@@ -1,6 +1,8 @@
 import pygame
 import random
 
+import utils.transport
+import utils.session
 # Constants
 SCREEN_WIDTH = 1000
 SCREEN_HEIGHT = 700
